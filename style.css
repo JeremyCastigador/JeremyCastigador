@@ -12,13 +12,17 @@ body {
     overflow-x: hidden;
 }
 
-@keyframes popUp {
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* slight pop up effect */
+    }
     to {
-        transform: scale(1);
         opacity: 1;
+        transform: translateY(0);
     }
 }
-
+        
 @keyframes shake {
     0% { transform: translateX(0); }
     25% { transform: translateX(-5px); }
@@ -245,9 +249,8 @@ body {
     min-height: 100vh;
     width: 100%;
     overflow-x: hidden;
-    transform: scale(0.9);
     opacity: 0;
-    animation: popUp 0.5s ease-out forwards;
+    animation: fadeIn 1s ease-in forwards;
 }
 
 /* ========================
