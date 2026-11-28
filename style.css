@@ -1776,3 +1776,117 @@ body.flashlight-active .flashlight-overlay {
         right: 20px;
     }
 }
+
+@media (max-width: 900px) {
+    .details-container,
+    .contact-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-grid,
+    .extra-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .content-container {
+        width: 100%;
+        margin-inline: auto;
+        padding: 76px 16px 40px;
+        align-content: center;
+    }
+
+    .content-container > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .content-container > div:last-child {
+        width: min(100%, 620px);
+    }
+
+    .details-container,
+    .project-container,
+    .contact-container {
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    .details-container,
+    .contact-container {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .project-container {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .footer {
+        padding-bottom: calc(100px + env(safe-area-inset-bottom));
+    }
+}
+
+@media (max-width: 480px) {
+    .content-container {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .content-container h1 {
+        font-size: clamp(26px, 8vw, 32px);
+        line-height: 1.15;
+        letter-spacing: -0.5px;
+    }
+
+    .image-container {
+        width: min(200px, 65vw);
+        height: min(200px, 65vw);
+    }
+
+    .details-container,
+    .contact-container {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .about-section,
+    .right-card div {
+        padding: 18px;
+    }
+
+    .certificate-card,
+    .con {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .project-container {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .project-grid,
+    .extra-items {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .gallery-preview-grid img {
+        height: 82px;
+    }
+
+    .left-contact,
+    .right-contact,
+    .social-media,
+    .social-media a,
+    .left-contact a {
+        min-width: 0;
+    }
+
+    .left-contact a,
+    .social-media a {
+        overflow-wrap: anywhere;
+    }
+}
